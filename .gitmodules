@@ -5,6 +5,9 @@
 [submodule "LMPdata"]
 	path = LMPdata
 	url = https://github.com/alekrutkowski/lmpdata
+[submodule "OECDdata"]
+	path = OECDdata
+	url = https://github.com/alekrutkowski/oecddata
 [submodule "autoshiny"]
 	path = autoshiny
 	url = https://github.com/alekrutkowski/autoshiny
